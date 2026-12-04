@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#6fa8dc" />
+    <meta name="description" content="Kiteflight: tap to lift a paper kite through bamboo gates over a dawn valley, catching lanterns and riding the wind." />
+    <meta property="og:title" content="Kiteflight" />
+    <meta property="og:description" content="One tap, one paper kite, and a valley full of bamboo gates." />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <title>Kiteflight</title>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <div class="hud" id="hud" hidden>
+      <div class="pill big"><b id="score">0</b></div>
+      <div class="pill"><span class="lan">🏮</span><b id="lanterns">0</b></div>
+      <div class="pill dim" id="best"></div>
+      <button class="pill btn-pause" id="pause" type="button" aria-label="Pause">❚❚</button>
+    </div>
+    <div class="hint" id="hint" hidden>Tap, click or press Space to lift</div>
+    <div class="banner" id="banner"></div>
+
+    <section class="overlay" id="menu">
+      <div class="panel">
+        <h1 class="logo">Kite<span>flight</span></h1>
+        <p class="tag">One tap lifts your paper kite. Thread the bamboo gates.</p>
+        <button class="btn primary" id="play-endless" type="button">Endless Valley</button>
+        <button class="btn" id="play-flights" type="button">Flights <span id="stars-total"></span></button>
+        <button class="btn" id="how-btn" type="button">How to play</button>
+        <div class="toggles">
+          <button class="chip" id="music-btn" type="button" aria-pressed="true">♪ Music</button>
+          <button class="chip" id="sfx-btn" type="button" aria-pressed="true">🔊 Sound</button>
+        </div>
+        <p class="records" id="records"></p>
+      </div>
+    </section>
+
+    <section class="overlay" id="flights" hidden>
+      <div class="panel wide">
+        <div class="panel-head"><button class="btn ghost" id="flights-back" type="button">← Back</button><h2>Flights</h2></div>
+        <p class="tag">Reach the finish flags. Stars: finish · half the lanterns · nearly all the lanterns.</p>
+        <div class="level-grid" id="level-grid"></div>
+      </div>
+    </section>
+
+    <section class="overlay" id="how" hidden>
+      <div class="panel">
+        <h2>How to play</h2>
+        <ul class="how">
+          <li>Tap, click, or press Space / ↑ / W to give your kite a lift. Let go and it drifts down.</li>
+          <li>Fly through the gaps in the <b>bamboo gates</b>. Touching bamboo or the rice fields ends the flight.</li>
+          <li>Catch glowing <b>lanterns</b> for bonus points and stars.</li>
+          <li>White wind streaks push you <b>up</b>; dark streaks push you <b>down</b>. Some gates sway.</li>
+          <li>P or Esc pauses.</li>
+        </ul>
+        <button class="btn primary" id="how-close" type="button">Got it</button>
+      </div>
+    </section>
+
+    <section class="overlay" id="paused" hidden>
+      <div class="panel">
+        <h2>Paused</h2>
+        <button class="btn primary" id="resume" type="button">Resume</button>
+        <button class="btn" id="restart" type="button">Restart</button>
+        <button class="btn" id="quit" type="button">Main menu</button>
+      </div>
+    </section>
+
+    <section class="overlay" id="end" hidden>
+      <div class="panel">
+        <h2 id="end-title">Tangled!</h2>
+        <div class="end-stars" id="end-stars"></div>
+        <p class="tag" id="end-text"></p>
+        <button class="btn primary" id="end-primary" type="button">Fly again</button>
+        <button class="btn" id="end-secondary" type="button">Menu</button>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
