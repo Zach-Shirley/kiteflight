@@ -47,10 +47,12 @@ function hud() {
     $('score').textContent = String(score());
     $('lanterns').textContent = String(world.got);
     $('best').textContent = `Best ${Math.max(store.best, score())}`;
+    $('best').classList.remove('dim');
   } else {
     $('score').textContent = `${world.passed}/${world.F.gates}`;
     $('lanterns').textContent = `${world.got}/${LANTERNS[mode.index]}`;
     $('best').textContent = world.F.name;
+    $('best').classList.add('dim');
   }
 }
 

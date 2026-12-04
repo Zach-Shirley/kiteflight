@@ -153,8 +153,8 @@ export const FLIGHTS: Flight[] = [
   { name: 'Lantern Path', brief: 'A lantern in almost every gate.', seed: 202, gates: 20, gap: [215, 190], spacing: 260, speed: 165, swing: 0, gusts: 0, lanterns: 0.9 },
   { name: 'Swaying Bamboo', brief: 'Some gates sway up and down. Time it.', seed: 303, gates: 22, gap: [210, 185], spacing: 260, speed: 170, swing: 0.5, gusts: 0, lanterns: 0.5 },
   { name: 'Gusty Terraces', brief: 'Streaks of wind push you up or down.', seed: 404, gates: 24, gap: [205, 180], spacing: 265, speed: 170, swing: 0.2, gusts: 0.5, lanterns: 0.5 },
-  { name: 'Narrow Pass', brief: 'The gates close in.', seed: 505, gates: 26, gap: [190, 160], spacing: 255, speed: 178, swing: 0.25, gusts: 0.25, lanterns: 0.5 },
-  { name: 'Summit Winds', brief: 'Everything at once, all the way to the top.', seed: 606, gates: 32, gap: [185, 150], spacing: 250, speed: 185, swing: 0.4, gusts: 0.4, lanterns: 0.5 },
+  { name: 'Narrow Pass', brief: 'The gates close in.', seed: 505, gates: 24, gap: [200, 172], spacing: 260, speed: 175, swing: 0.2, gusts: 0.2, lanterns: 0.5 },
+  { name: 'Summit Winds', brief: 'Everything at once, all the way to the top.', seed: 606, gates: 28, gap: [195, 165], spacing: 258, speed: 180, swing: 0.3, gusts: 0.3, lanterns: 0.5 },
 ];
 
 /** Total lanterns placed in a fixed flight (built once from its seed). */
